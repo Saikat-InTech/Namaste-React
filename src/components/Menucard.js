@@ -1,24 +1,34 @@
-import { MENU_URl } from "../util/constant";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import { useLocation, useParams } from "react-router-dom";
+import { mock_data } from "../util/mock_data";
 
 const Menucard = () => {
+  const { resid } = useParams();
+  const { state } = useLocation();
+  const [menu, setMenu] = useState(null);
+
   useEffect(() => {
-    data();
+    setMenu(mock_data.card.card);
   }, []);
 
-  const data = async () => {
-    const menuItem = await fetch(MENU_URl);
-    // console.log(menuItem);
-    const json = await menuItem.json();
-    // console.log(json);
-  };
+  if (!menu) return <p>Loading menu...</p>;
 
   return (
     <div>
-      <h1>name</h1>
-      <h3>avg rat</h3>
+      <h1>{state?.restaurantName || `Restaurant ${resid}`}</h1>
+      <h2>{menu["@type"]}</h2>
+      <h3>{menu.title}</h3>
       <ul>
-        <li>briyani</li>
+        {menu.itemCards?.map(({ card }) => {
+          const item = card.info;
+          const price = item.finalPrice ?? item.price;
+
+          return (
+            <li key={item.id}>
+              {item.name} - ₹{price / 100}
+            </li>
+          );
+        })}
       </ul>
     </div>
   );
