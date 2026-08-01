@@ -1,36 +1,45 @@
-import { useEffect, useState } from "react";
-import { useLocation, useParams } from "react-router-dom";
+import { useState } from "react";
 import { mock_data } from "../util/mock_data";
 
 const Menucard = () => {
-  const { resid } = useParams();
-  const { state } = useLocation();
-  const [menu, setMenu] = useState(null);
+  const [show, setShow] = useState(null);
 
-  useEffect(() => {
-    setMenu(mock_data.card.card);
-  }, []);
-
-  if (!menu) return <p>Loading menu...</p>;
+  const handleClick = (id) => {
+    setShow(show === id ? null : id);
+  };
 
   return (
-    <div>
-      <h1>{state?.restaurantName || `Restaurant ${resid}`}</h1>
-      <h2>{menu["@type"]}</h2>
-      <h3>{menu.title}</h3>
-      <ul>
-        {menu.itemCards?.map(({ card }) => {
-          const item = card.info;
-          const price = item.finalPrice ?? item.price;
+    <div className="pt-10">
+      {/* Heading */}
+      <h1 className="text-3xl font-bold text-center mb-8">Our Menu</h1>
+
+      {/* Accordion Container */}
+      <div className="w-8/12 mx-auto">
+        {mock_data.card.card.itemCards.map((e) => {
+          const item = e.card.info;
 
           return (
-            <li key={item.id}>
-              {item.name} - ₹{price / 100}
-            </li>
+            <div key={item.id} className="mb-4">
+              {/* Accordion Header */}
+              <div
+                className="flex justify-between items-center bg-gray-200 p-4 rounded-lg cursor-pointer"
+                onClick={() => handleClick(item.id)}>
+                <span className="font-bold">{item.name}</span>
+                <span>⬇️</span>
+              </div>
+
+              {/* Accordion Content */}
+              {show === item.id && (
+                <div className="bg-gray-100 p-4 rounded-b-lg">
+                  <p>Price: ₹{item.price / 100}</p>
+                </div>
+              )}
+            </div>
           );
         })}
-      </ul>
+      </div>
     </div>
   );
 };
+
 export default Menucard;
