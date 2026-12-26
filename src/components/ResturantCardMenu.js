@@ -8,8 +8,10 @@ const ResturantCardMenu = () => {
 
   // Static URL
   const URL =
-    "https://www.swiggy.com/dapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=22.6179161&lng=88.4390412&restaurantId=38941&catalog_qa=undefined&submitAction=ENTER";
-
+    "https://cors.io/?url=" +
+    encodeURIComponent(
+      "https://www.swiggy.com/dapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=22.6179161&lng=88.4390412&restaurantId=38941&catalog_qa=undefined&submitAction=ENTER",
+    );
   const fetchData = async () => {
     try {
       const response = await fetch(URL);
@@ -32,7 +34,11 @@ const ResturantCardMenu = () => {
   if (error) return <p>Error: {error}</p>;
 
   return (
-    <div>{menu ? <ResCard menu={menu} /> : <p>No menu available.</p>}</div>
+    <div>
+      {menu ?
+        <ResCard menu={menu} />
+      : <p>No menu available.</p>}
+    </div>
   );
 };
 

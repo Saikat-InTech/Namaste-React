@@ -1,1553 +1,2836 @@
-export const cardList = [
-  {
-    info: {
-      id: "134542",
-      name: "French Loaf Bakery & Cafe",
-      cloudinaryImageId:
-        "RX_THUMBNAIL/IMAGES/VENDOR/2025/5/2/29a33b69-2aba-4b58-81b1-7c8c13960901_134542.jpg",
-      locality: "Lake Town",
-      areaName: "Lake Town",
-      costForTwo: "₹400 for two",
-      cuisines: [
-        "Desserts",
-        "Cakes and Pastries",
-        "Bakery",
-        "Snacks",
-        "Pizzas",
-        "Beverages",
-      ],
-      avgRating: 4.6,
-      parentId: "586578",
-      avgRatingString: "4.6",
-      totalRatingsString: "6.5K+",
-      sla: {
-        deliveryTime: 29,
-        lastMileTravel: 2.8,
-        serviceability: "SERVICEABLE",
-        slaString: "25-30 mins",
-        lastMileTravelString: "2.8 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 22:00:00",
-        opened: true,
-      },
-      badges: {},
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {},
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "ITEMS",
-        subHeader: "AT ₹5",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "4.2",
-          ratingCount: "379",
-        },
-        source: "GOOGLE",
-        sourceIconImageId: "v1704440323/google_ratings/rating_google_tag",
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/french-loaf-bakery-and-cafe-lake-town-rest134542",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "14154",
-      name: "Subway",
-      cloudinaryImageId:
-        "RX_THUMBNAIL/IMAGES/VENDOR/2025/6/12/96bd543f-a5ab-48e3-a157-dfe5e376d995_14154.jpg",
-      locality: "Lake Town",
-      areaName: "Lake Town",
-      costForTwo: "₹350 for two",
-      cuisines: ["sandwich", "Salads", "wrap", "Healthy Food"],
-      avgRating: 4.1,
-      parentId: "2",
-      avgRatingString: "4.1",
-      totalRatingsString: "22K+",
-      sla: {
-        deliveryTime: 31,
-        lastMileTravel: 3,
-        serviceability: "SERVICEABLE",
-        slaString: "30-40 mins",
-        lastMileTravelString: "3.0 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 23:55:00",
-        opened: true,
-      },
-      badges: {},
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {},
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "ITEMS",
-        subHeader: "AT ₹119",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "4.1",
-          ratingCount: "1.0K+",
-        },
-        source: "GOOGLE",
-        sourceIconImageId: "v1704440323/google_ratings/rating_google_tag",
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/subway-lake-town-rest14154",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "857064",
-      name: "Blue Tokai Coffee Roasters",
-      cloudinaryImageId: "3c0801e42b0d45143307657f153d642b",
-      locality: "Sector 3",
-      areaName: "Salt Lake",
-      costForTwo: "₹600 for two",
-      cuisines: ["Cafe", "Coffee", "Beverages"],
-      avgRating: 4.6,
-      parentId: "2682",
-      avgRatingString: "4.6",
-      totalRatingsString: "679",
-      sla: {
-        deliveryTime: 44,
-        lastMileTravel: 6.5,
-        serviceability: "SERVICEABLE",
-        slaString: "40-45 mins",
-        lastMileTravelString: "6.5 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 23:59:00",
-        opened: true,
-      },
-      badges: {
-        imageBadges: [
-          {
-            imageId: "newg.png",
-            description: "Gourmet",
-          },
-        ],
-      },
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {
-            badgeObject: [
-              {
-                attributes: {
-                  description: "Gourmet",
-                  imageId: "newg.png",
+export const mock_data= {
+                card: {
+                  card: {
+                    "@type":
+                      "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+                    title: "Recommended",
+                    itemCards: [
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "113835815",
+                            name: "Crispy Falafel Hot Dog",
+                            category: "Top Dogs  ",
+                            description:
+                              "Our Crispy Falafel Dog Wrapped With Kabuli Chana Paste Patty Fried & Topped With Garlic Mayo & Spicy Mayo",
+                            imageId: "d1e0a3c90c17a817a90049b315eebe1a",
+                            inStock: 1,
+                            isVeg: 1,
+                            price: 16900,
+                            finalPrice: 13900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "125275168",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "VEG",
+                            },
+                            ribbon: {},
+                            showImage: true,
+                            offerTags: [
+                              {
+                                matchText: "SILD",
+                              },
+                            ],
+                            itemBadge: {},
+                            badgesV2: {},
+                            itemNudgeType: "FinalPrice",
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "4.0",
+                                ratingCount: "2 ratings",
+                                ratingCountV2: "2",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            cartContext: "quick_prep",
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                            ],
+                            offerIds: ["20def279-1684-488b-b607-41c808080858"],
+                            isNinetyninestoreItem: true,
+                            parentId: "66510587",
+                            menuFilterIds: [
+                              "EATRIGHT",
+                              "VEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "16900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "96251935",
+                            name: "Lebanese Chicken Shawarma Wrap",
+                            category: "World Of Wraps",
+                            description:
+                              "( A Decade Old Classic Non Spicy Rolls Filled With Roasted Chicken In Pita Bread Topped With Peanut Sauce,Garlic Mayo & Veggies)",
+                            imageId: "5917bb1477a63a5f0ef36b129f20d09c",
+                            inStock: 1,
+                            price: 26900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "279795284",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                              {
+                                groupId: "279795285",
+                                groupName: "Addon For Chicken",
+                                choices: [
+                                  {
+                                    id: "107704797",
+                                    name: "Double Chicken",
+                                    price: 7900,
+                                    inStock: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 1,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "NONVEG",
+                            },
+                            defaultPrice: 26900,
+                            ribbon: {
+                              text: "Bestseller",
+                              textColor: "#ffffff",
+                              topBackgroundColor: "#d53d4c",
+                              bottomBackgroundColor: "#b02331",
+                            },
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            isBestseller: true,
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "5.0",
+                                ratingCount: "1 rating",
+                                ratingCountV2: "1",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                              {
+                                imageId:
+                                  "Health%20Hub/Sub%20categories/Item%20badges/Low%20cal%201_1.png",
+                              },
+                            ],
+                            parentId: "33674430",
+                            menuFilterIds: [
+                              "EATRIGHT",
+                              "bestseller",
+                              "NONVEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "26900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "96251937",
+                            name: "Turkish Shish Chicken Wrap",
+                            category: "World Of Wraps",
+                            description:
+                              "(Shish Skewer Chicken Grilled To Perfection And Wrapped In Pita Bread & Topped With Hummus & Spicy Mayo)",
+                            imageId: "72f79a944af307eaaa91c7d5e7fffaf6",
+                            inStock: 1,
+                            price: 26900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "279795288",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "NONVEG",
+                            },
+                            defaultPrice: 26900,
+                            ribbon: {
+                              text: "Bestseller",
+                              textColor: "#ffffff",
+                              topBackgroundColor: "#d53d4c",
+                              bottomBackgroundColor: "#b02331",
+                            },
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            isBestseller: true,
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "5.0",
+                                ratingCount: "1 rating",
+                                ratingCountV2: "1",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                              {
+                                imageId:
+                                  "Health%20Hub/Sub%20categories/Item%20badges/Low%20cal%201_1.png",
+                              },
+                            ],
+                            parentId: "33674597",
+                            menuFilterIds: [
+                              "EATRIGHT",
+                              "bestseller",
+                              "NONVEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "26900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "96251939",
+                            name: "American Crispy Chicken Wrap",
+                            category: "World Of Wraps",
+                            description:
+                              "( Ultimate Tasting Crispy Chicken Strips Battered And Layered With Panko Bread Crumb Fried & Topped With Garlic Mayo For A Crispy Bite Everytime)",
+                            imageId: "024e39bb3a5648d203acef37a23fabf2",
+                            inStock: 1,
+                            price: 26900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "279795289",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                              {
+                                groupId: "279795290",
+                                groupName: "Addon For Chicken",
+                                choices: [
+                                  {
+                                    id: "107704797",
+                                    name: "Double Chicken",
+                                    price: 7900,
+                                    inStock: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 1,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "NONVEG",
+                            },
+                            defaultPrice: 26900,
+                            ribbon: {
+                              text: "Bestseller",
+                              textColor: "#ffffff",
+                              topBackgroundColor: "#d53d4c",
+                              bottomBackgroundColor: "#b02331",
+                            },
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            isBestseller: true,
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "4.6",
+                                ratingCount: "209 ratings",
+                                ratingCountV2: "209",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                            ],
+                            parentId: "33674140",
+                            menuFilterIds: [
+                              "EATRIGHT",
+                              "bestseller",
+                              "NONVEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "26900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "96251940",
+                            name: "Mexican Shawarma Wrap",
+                            category: "World Of Wraps",
+                            description:
+                              "Roasted Shawarma Chicken In Pita Bread Topped With Chipotle Garlic & Peanut Sauce",
+                            imageId: "05c07d75ae75e4e07a6a931cfc93ec69",
+                            inStock: 1,
+                            price: 26900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "279795291",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                              {
+                                groupId: "279795292",
+                                groupName: "Addon For Chicken",
+                                choices: [
+                                  {
+                                    id: "107704797",
+                                    name: "Double Chicken",
+                                    price: 7900,
+                                    inStock: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 1,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "NONVEG",
+                            },
+                            defaultPrice: 26900,
+                            ribbon: {
+                              text: "Bestseller",
+                              textColor: "#ffffff",
+                              topBackgroundColor: "#d53d4c",
+                              bottomBackgroundColor: "#b02331",
+                            },
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            isBestseller: true,
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "4.6",
+                                ratingCount: "137 ratings",
+                                ratingCountV2: "137",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                              {
+                                imageId:
+                                  "Health%20Hub/Sub%20categories/Item%20badges/Low%20cal%201_1.png",
+                              },
+                            ],
+                            parentId: "33674450",
+                            menuFilterIds: [
+                              "EATRIGHT",
+                              "bestseller",
+                              "NONVEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "26900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "96251943",
+                            name: "Ultimate Crunchy Fish Wrap",
+                            category: "World Of Wraps",
+                            description:
+                              "A Must Try Roll Made Of Classic Bombay Bhetki Fish Made Tasty & Layered With Bread Crumb & Topped With Spicy Mayo & Garlic Mayo With Veggies",
+                            imageId: "7da168be51318864d57c058c05db6ec3",
+                            inStock: 1,
+                            price: 26900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "279795295",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "NONVEG",
+                            },
+                            defaultPrice: 26900,
+                            ribbon: {},
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "4.9",
+                                ratingCount: "71 ratings",
+                                ratingCountV2: "71",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                            ],
+                            parentId: "33674612",
+                            menuFilterIds: [
+                              "EATRIGHT",
+                              "NONVEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "26900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "96251945",
+                            name: "Greek Falafel Wrap",
+                            category: "World Of Wraps",
+                            description:
+                              "(Ultimate Veggie Delight Made Of A Very Tasty Kabuli Chana Paste Patty Fried & Layered With Panko Bread Crumb & Topped With Garlic Mayo & Veggies)",
+                            imageId: "a38320541d138a50d729fe96b04bbcd2",
+                            inStock: 1,
+                            isVeg: 1,
+                            price: 26900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "279795296",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "VEG",
+                            },
+                            defaultPrice: 26900,
+                            ribbon: {
+                              text: "Bestseller",
+                              textColor: "#ffffff",
+                              topBackgroundColor: "#d53d4c",
+                              bottomBackgroundColor: "#b02331",
+                            },
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            isBestseller: true,
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "4.8",
+                                ratingCount: "49 ratings",
+                                ratingCountV2: "49",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                            ],
+                            parentId: "33674356",
+                            menuFilterIds: [
+                              "EATRIGHT",
+                              "bestseller",
+                              "VEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "26900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "106788092",
+                            name: "Turkish Shish Paneer Wrap",
+                            category: "World Of Wraps",
+                            description:
+                              "Fabulous Tasting Paneer Marinated In Shawarma Spice & Grilled With Veggies To Be Topped With A Very Classic Garlic Mayo Sauce For A Delightful Bite)",
+                            imageId: "068a47b0a536e332ad8c81c5bddedbe0",
+                            inStock: 1,
+                            isVeg: 1,
+                            price: 26900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "279795297",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "VEG",
+                            },
+                            defaultPrice: 26900,
+                            ribbon: {},
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "3.0",
+                                ratingCount: "30 ratings",
+                                ratingCountV2: "30",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#D9EFEC", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_medium",
+                                ratingTextColor: "rating_medium",
+                                ratingCountTextColor: "rating_medium",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                            ],
+                            parentId: "33674604",
+                            menuFilterIds: ["EATRIGHT", "VEG", "offer"],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "26900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "96251971",
+                            name: "Veg Classic Hummus",
+                            category:
+                              "Healthy Hummus (served With Pita Bread)  ",
+                            description:
+                              "(A Must Have For All Fitness Freaks As It?S A Perfect Gym Diet Made Of Kabuli Chana Paste Mixed With Tahina,Garlic,Olive Oil Served With Pita Bread)",
+                            imageId: "0659a6fca2bba3dd89d122098fb021c0",
+                            inStock: 1,
+                            isVeg: 1,
+                            price: 25900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "125275215",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "VEG",
+                            },
+                            ribbon: {},
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "2.9",
+                                ratingCount: "68 ratings",
+                                ratingCountV2: "68",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#FFF0CD", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_low",
+                                ratingTextColor: "rating_low",
+                                ratingCountTextColor: "rating_low",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            parentId: "33674617",
+                            menuFilterIds: ["VEG", "offer"],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "25900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "96251972",
+                            name: "Chicken Shawarma Hummus",
+                            category:
+                              "Healthy Hummus (served With Pita Bread)  ",
+                            description:
+                              "(A Must Have For All Fitness Freaks As It?S A Perfect Gym Diet Made Of Kabuli Chana Paste Mixed With Tahina,Garlic,Olive Oil Served With Pita Bread & Topped With Roasted Shawarma Chicken",
+                            imageId: "c3a1d784088918ba59344b0ae51a8756",
+                            inStock: 1,
+                            price: 34900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "125275216",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                              {
+                                groupId: "125275217",
+                                groupName: "Addon For Chicken",
+                                choices: [
+                                  {
+                                    id: "107704797",
+                                    name: "Double Chicken",
+                                    price: 7900,
+                                    inStock: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 1,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "NONVEG",
+                            },
+                            ribbon: {
+                              text: "Bestseller",
+                              textColor: "#ffffff",
+                              topBackgroundColor: "#d53d4c",
+                              bottomBackgroundColor: "#b02331",
+                            },
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            isBestseller: true,
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "4.5",
+                                ratingCount: "244 ratings",
+                                ratingCountV2: "244",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            parentId: "125968224",
+                            menuFilterIds: [
+                              "bestseller",
+                              "NONVEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "34900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "96251950",
+                            name: "Roasted Shawarma Chicken Biryani",
+                            category:
+                              "Biryani Meals (lunch & Dinner & Anytime)",
+                            description:
+                              "(When Hungry Just Try This Classic Dish From Shawarma Nation Made Of Long Basmati Rice On Top Of Tongue Twister Gravy Topped With Roasted Shawarma Chicken)",
+                            imageId: "f9dddef44991620fc44e767a9b8cf7c8",
+                            inStock: 1,
+                            price: 38900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "284652968",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                              {
+                                groupId: "284652969",
+                                groupName: "Addon For Chicken",
+                                choices: [
+                                  {
+                                    id: "107704797",
+                                    name: "Double Chicken",
+                                    price: 7900,
+                                    inStock: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 1,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "NONVEG",
+                            },
+                            ribbon: {},
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "3.9",
+                                ratingCount: "112 ratings",
+                                ratingCountV2: "112",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#D9EFEC", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_medium",
+                                ratingTextColor: "rating_medium",
+                                ratingCountTextColor: "rating_medium",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                            ],
+                            parentId: "125968229",
+                            menuFilterIds: ["EATRIGHT", "NONVEG", "offer"],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "38900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "98736032",
+                            name: "Flying Fish Biryani",
+                            category:
+                              "Biryani Meals (lunch & Dinner & Anytime)",
+                            description:
+                              "(Ultimate Crispy & Tasty Bombay Bhetki Fish Battered & Covered In Panko Bread Crumb & Topped On Long Basmati Rice Over A Bed Of Tongue Twister Gravy)",
+                            imageId: "cfd04d2032fc40779beab103fe0d54f1",
+                            inStock: 1,
+                            price: 38900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "284652974",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "NONVEG",
+                            },
+                            ribbon: {},
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "4.8",
+                                ratingCount: "10 ratings",
+                                ratingCountV2: "10",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                            ],
+                            parentId: "66713767",
+                            menuFilterIds: [
+                              "EATRIGHT",
+                              "NONVEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_final_price: "0",
+                              swiggy_listing_price: "38900",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "116473590",
+                            name: "Shish Chicken Biryani",
+                            category:
+                              "Biryani Meals (lunch & Dinner & Anytime)",
+                            description:
+                              "(When Hungry Just Try This Classic Dish From Shawarma Nation Made Of Long Basmati Rice On Top Of Tongue Twister Gravy Topped With Shish Skewer Chicken Grilled)",
+                            imageId: "cdb2ad19e92e26bbba5db60c6eb1c066",
+                            inStock: 1,
+                            price: 39900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "284652976",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "NONVEG",
+                            },
+                            ribbon: {},
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "5.0",
+                                ratingCount: "1 rating",
+                                ratingCountV2: "1",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                            ],
+                            parentId: "125968230",
+                            menuFilterIds: [
+                              "EATRIGHT",
+                              "NONVEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "39900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "107578239",
+                            name: "Grilled Paneer Biryani",
+                            category:
+                              "Biryani Meals (lunch & Dinner & Anytime)",
+                            description:
+                              "(Super Flavourful Long Basmati Rice Layered On Tongue Twister Gravy Topped With Marinated & Grilled Paneer Chunks)",
+                            imageId: "8cb205008886b4780e51f08262fb6137",
+                            inStock: 1,
+                            isVeg: 1,
+                            price: 39900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "284652977",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "VEG",
+                            },
+                            ribbon: {},
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "4.0",
+                                ratingCount: "2 ratings",
+                                ratingCountV2: "2",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                            ],
+                            parentId: "125968227",
+                            menuFilterIds: [
+                              "EATRIGHT",
+                              "VEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "39900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "96251946",
+                            name: "Barbecue Tendergrill Chicken Burger",
+                            category: "Mighty Burgers (strike The Hunger)",
+                            description:
+                              "(Ultimate Juicy & Tender Chicken Leg Grilled To Perfection & Topped With Barbecue Sauce & Veggies With A Tender Touch Of Spicy Mayo To Give A Burst Of Flavours In The First Bite)",
+                            imageId: "bc458659ae4223c8c8b89d20611186f6",
+                            inStock: 1,
+                            price: 30900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "125275218",
+                                groupName: "Add-ons",
+                                choices: [
+                                  {
+                                    id: "107704798",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704800",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704799",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704801",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704802",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704803",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704804",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704805",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704806",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704808",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "NONVEG",
+                            },
+                            ribbon: {},
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "4.2",
+                                ratingCount: "22 ratings",
+                                ratingCountV2: "22",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                            ],
+                            parentId: "33674146",
+                            menuFilterIds: [
+                              "EATRIGHT",
+                              "NONVEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_final_price: "0",
+                              swiggy_listing_price: "30900",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "96251948",
+                            name: "Ultimate Crispy Chicken Cheese Burger",
+                            category: "Mighty Burgers (strike The Hunger)",
+                            description:
+                              "(Tasty Chicken Keema Patty Blended With Shawarma Spices And Made Crispy With Japanese Panko Bread Crumb Topped With Cheese & Veggies With A Touch Of Spicy Mayo & Garlic Mayo For Bursting Flavors)",
+                            imageId: "412e5bd6dafe79b285fb40643053c857",
+                            inStock: 1,
+                            price: 24900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "125275221",
+                                groupName: "Add-ons",
+                                choices: [
+                                  {
+                                    id: "107704798",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704800",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704799",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704801",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704802",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704803",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704804",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704805",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704806",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704808",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                              {
+                                groupId: "125275222",
+                                groupName: "Addon For Chicken",
+                                choices: [
+                                  {
+                                    id: "107704797",
+                                    name: "Double Chicken",
+                                    price: 7900,
+                                    inStock: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 1,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "NONVEG",
+                            },
+                            ribbon: {},
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "4.0",
+                                ratingCount: "14 ratings",
+                                ratingCountV2: "14",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            parentId: "33674611",
+                            menuFilterIds: ["NONVEG", "offer", "toprated"],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "24900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "96251970",
+                            name: "Chicken Shawarma Salad",
+                            category: "Ultimate Salads   ",
+                            description:
+                              "A Must Try For Everyone.It Comes With Roasted Shawarma Chicken Mixed With Greens & Garlic Mayo & Various Other Dips. You Will Want More With Every Bite You Take!",
+                            imageId: "1f4f46f37c20415c06a8959bb69ad1be",
+                            inStock: 1,
+                            price: 34900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "125275225",
+                                groupName: "Add-on For All",
+                                choices: [
+                                  {
+                                    id: "107704786",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704788",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704787",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704789",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704790",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704791",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704792",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704793",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704794",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704796",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                              {
+                                groupId: "125275226",
+                                groupName: "Addon For Chicken",
+                                choices: [
+                                  {
+                                    id: "107704797",
+                                    name: "Double Chicken",
+                                    price: 7900,
+                                    inStock: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 1,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "NONVEG",
+                            },
+                            ribbon: {
+                              text: "Bestseller",
+                              textColor: "#ffffff",
+                              topBackgroundColor: "#d53d4c",
+                              bottomBackgroundColor: "#b02331",
+                            },
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            isBestseller: true,
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "4.4",
+                                ratingCount: "604 ratings",
+                                ratingCountV2: "604",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                            ],
+                            parentId: "33674236",
+                            menuFilterIds: [
+                              "EATRIGHT",
+                              "bestseller",
+                              "NONVEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "34900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                      {
+                        card: {
+                          "@type":
+                            "type.googleapis.com/swiggy.presentation.food.v2.Dish",
+                          info: {
+                            id: "100915320",
+                            name: "Fish Finger (6 Pcs)",
+                            category: "Farm Fresh Starters & Grills  ",
+                            description:
+                              "Get Fishilicious With Our Bombay Bhetki Fish Finger Battered And Made Crispy With Special Panko Bread Crumb Served With Garlic Dip & Spicy Dip)",
+                            imageId: "3d7bc3714ae4dcd3f06c160c280fef22",
+                            inStock: 1,
+                            price: 35900,
+                            variants: {},
+                            variantsV2: {},
+                            addons: [
+                              {
+                                groupId: "125275232",
+                                groupName: "Add-ons",
+                                choices: [
+                                  {
+                                    id: "107704798",
+                                    name: "Extra Cheese",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704800",
+                                    name: "Zaatar Pita",
+                                    price: 4000,
+                                    inStock: 1,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704799",
+                                    name: "French Fries",
+                                    price: 11900,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704801",
+                                    name: "Garlic Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704802",
+                                    name: "Spicy Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704803",
+                                    name: "Mustard Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704804",
+                                    name: "Mexican Mayo",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704805",
+                                    name: "Hummus Dip",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704806",
+                                    name: "Green Chutney",
+                                    price: 4000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                  {
+                                    id: "107704808",
+                                    name: "Thumps Up Pet Bottle 500 Ml",
+                                    price: 3000,
+                                    isVeg: 1,
+                                    isEnabled: 1,
+                                  },
+                                ],
+                                maxAddons: 10,
+                                maxFreeAddons: -1,
+                              },
+                            ],
+                            itemAttribute: {
+                              vegClassifier: "NONVEG",
+                            },
+                            ribbon: {},
+                            showImage: true,
+                            itemBadge: {},
+                            badgesV2: {},
+                            ratings: {
+                              aggregatedRating: {
+                                rating: "4.3",
+                                ratingCount: "62 ratings",
+                                ratingCountV2: "62",
+                              },
+                              ratingsPresentationConfig: {
+                                bgGradient: {
+                                  colours: ["#C8F9E5", "#00FFFFFF"],
+                                  gradientDirection:
+                                    "GRADIENT_DIRECTION_LEFT_TO_RIGHT",
+                                },
+                                ratingIconColor: "rating_very_good",
+                                ratingTextColor: "rating_very_good",
+                                ratingCountTextColor: "rating_very_good",
+                                ratingFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                                ratingCountFontName:
+                                  "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+                              },
+                            },
+                            itemPriceStrikeOff: true,
+                            imageBadges: [
+                              {
+                                imageId: "merch_bau/High%20Protein%201_1.png",
+                              },
+                            ],
+                            parentId: "66883684",
+                            menuFilterIds: [
+                              "EATRIGHT",
+                              "NONVEG",
+                              "offer",
+                              "toprated",
+                            ],
+                            priceComparisonComms: {},
+                            instrumentationMetaMap: {
+                              swiggy_listing_price: "35900",
+                              swiggy_final_price: "0",
+                            },
+                          },
+                          analytics: {},
+                          hideRestaurantDetails: true,
+                        },
+                      },
+                    ],
+                    type: "CATEGORY_TYPE_RECOMMENDED",
+                    subtitleSuffix: {},
+                    categoryId: "-1",
+                  },
                 },
-              },
-            ],
-          },
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "₹150 OFF",
-        subHeader: "ABOVE ₹299",
-        discountTag: "FLAT DEAL",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "--",
-        },
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/blue-tokai-coffee-roasters-sector-3-salt-lake-rest857064",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "3638",
-      name: "Gupta Brothers -Ballygunge",
-      cloudinaryImageId: "s6osrxqumlqssg6wvu65",
-      locality: "Elgin Road",
-      areaName: "South Kolkata",
-      costForTwo: "₹300 for two",
-      cuisines: [
-        "Sweets",
-        "Desserts",
-        "Indian",
-        "Street Food",
-        "South Indian",
-        "Snacks",
-      ],
-      avgRating: 4.5,
-      veg: true,
-      parentId: "358878",
-      avgRatingString: "4.5",
-      totalRatingsString: "42K+",
-      sla: {
-        deliveryTime: 67,
-        lastMileTravel: 10.6,
-        serviceability: "SERVICEABLE",
-        slaString: "65-75 mins",
-        lastMileTravelString: "10.6 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 22:30:00",
-        opened: true,
-      },
-      badges: {},
-      isOpen: true,
-      aggregatedDiscountInfoV2: {},
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {},
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "4.1",
-          ratingCount: "2.4K+",
-        },
-        source: "GOOGLE",
-        sourceIconImageId: "v1704440323/google_ratings/rating_google_tag",
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/gupta-brothers-ballygunge-elgin-road-south-kolkata-rest3638",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "836578",
-      name: "Bakingo",
-      cloudinaryImageId:
-        "RX_THUMBNAIL/IMAGES/VENDOR/2025/9/11/fedd8abd-0b78-4ffc-89d2-38e2caccdbd3_836578.JPG",
-      locality: "Golaghata VIP road",
-      areaName: "Salt Lake",
-      costForTwo: "₹299 for two",
-      cuisines: ["Bakery", "Desserts", "Beverages", "Snacks"],
-      avgRating: 4.7,
-      parentId: "3818",
-      avgRatingString: "4.7",
-      totalRatingsString: "2.6K+",
-      sla: {
-        deliveryTime: 28,
-        lastMileTravel: 1.7,
-        serviceability: "SERVICEABLE",
-        slaString: "25-35 mins",
-        lastMileTravelString: "1.7 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-15 01:00:00",
-        opened: true,
-      },
-      badges: {
-        imageBadges: [
-          {
-            imageId: "android/static-assets/icons/big_rx.png",
-            description: "bolt!",
-          },
-        ],
-      },
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {
-            badgeObject: [
-              {
-                attributes: {
-                  description: "bolt!",
-                  imageId: "android/static-assets/icons/big_rx.png",
-                },
-              },
-            ],
-          },
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "ITEMS",
-        subHeader: "AT ₹79",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "--",
-        },
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/bakingo-golaghata-vip-road-salt-lake-rest836578",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "288393",
-      name: "Starbucks Coffee",
-      cloudinaryImageId:
-        "RX_THUMBNAIL/IMAGES/VENDOR/2025/10/6/7bd8ef2a-ab9b-4e82-b917-35f0cd38b308_288393.JPG",
-      locality: "Salt Lake",
-      areaName: "Salt Lake",
-      costForTwo: "₹400 for two",
-      cuisines: [
-        "Beverages",
-        "Cafe",
-        "Snacks",
-        "Desserts",
-        "Bakery",
-        "Ice Cream",
-      ],
-      avgRating: 4.6,
-      parentId: "195515",
-      avgRatingString: "4.6",
-      totalRatingsString: "2.9K+",
-      sla: {
-        deliveryTime: 45,
-        lastMileTravel: 6.3,
-        serviceability: "SERVICEABLE",
-        slaString: "40-45 mins",
-        lastMileTravelString: "6.3 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 23:00:00",
-        opened: true,
-      },
-      badges: {
-        imageBadges: [
-          {
-            imageId: "Green%20Dot%20Awards/Best%20In%20Veg%20Cafe.png",
-            description: "Delivery!",
-          },
-          {
-            imageId: "Rxawards/_CATEGORY-Cafe%20&%20Chai.png",
-            description: "Delivery!",
-          },
-        ],
-      },
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {
-            badgeObject: [
-              {
-                attributes: {
-                  description: "Delivery!",
-                  imageId: "Green%20Dot%20Awards/Best%20In%20Veg%20Cafe.png",
-                },
-              },
-              {
-                attributes: {
-                  description: "Delivery!",
-                  imageId: "Rxawards/_CATEGORY-Cafe%20&%20Chai.png",
-                },
-              },
-            ],
-          },
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "20% OFF",
-        discountTag: "FLAT DEAL",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "4.4",
-          ratingCount: "3.5K+",
-        },
-        source: "GOOGLE",
-        sourceIconImageId: "v1704440323/google_ratings/rating_google_tag",
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/starbucks-coffee-salt-lake-rest288393",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "320810",
-      name: "Cafe Coffee Day",
-      cloudinaryImageId:
-        "RX_THUMBNAIL/IMAGES/VENDOR/2025/8/21/1081a677-5f7c-4138-9009-3c6912f0de4a_320810.JPG",
-      locality: "Salt Lake",
-      areaName: "Bidhannagar",
-      costForTwo: "₹400 for two",
-      cuisines: [
-        "Beverages",
-        "Cafe",
-        "Snacks",
-        "Desserts",
-        "Burgers",
-        "Ice Cream",
-        "Bakery",
-        "Fast Food",
-      ],
-      avgRating: 4.5,
-      parentId: "1",
-      avgRatingString: "4.5",
-      totalRatingsString: "692",
-      sla: {
-        deliveryTime: 32,
-        lastMileTravel: 3,
-        serviceability: "SERVICEABLE",
-        slaString: "30-35 mins",
-        lastMileTravelString: "3.0 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 23:00:00",
-        opened: true,
-      },
-      badges: {},
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {},
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "ITEMS",
-        subHeader: "AT ₹100",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "--",
-        },
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/cafe-coffee-day-salt-lake-bidhannagar-rest320810",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "284638",
-      name: "Dariole",
-      cloudinaryImageId: "spql32t627oh688uqyui",
-      locality: "Sector 1",
-      areaName: "Salt Lake",
-      costForTwo: "₹150 for two",
-      cuisines: ["Bakery", "Desserts"],
-      avgRating: 4.7,
-      parentId: "6960",
-      avgRatingString: "4.7",
-      totalRatingsString: "2.9K+",
-      sla: {
-        deliveryTime: 39,
-        lastMileTravel: 7.5,
-        serviceability: "SERVICEABLE",
-        slaString: "35-40 mins",
-        lastMileTravelString: "7.5 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 22:15:00",
-        opened: true,
-      },
-      badges: {},
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {},
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "₹75 OFF",
-        subHeader: "ABOVE ₹249",
-        discountTag: "FLAT DEAL",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "--",
-        },
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/dariole-sector-1-salt-lake-rest284638",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "4576",
-      name: "Gupta Brothers",
-      cloudinaryImageId: "tpzngxqlubqycwz38emk",
-      locality: "Salt Lake",
-      areaName: "Swimming Pool",
-      costForTwo: "₹300 for two",
-      cuisines: ["North Indian", "South Indian", "Chinese"],
-      avgRating: 4.3,
-      veg: true,
-      parentId: "437",
-      avgRatingString: "4.3",
-      totalRatingsString: "6.7K+",
-      sla: {
-        deliveryTime: 58,
-        lastMileTravel: 7.3,
-        serviceability: "SERVICEABLE",
-        slaString: "55-65 mins",
-        lastMileTravelString: "7.3 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 22:45:00",
-        opened: true,
-      },
-      badges: {
-        imageBadges: [
-          {
-            imageId: "Rxawards/_CATEGORY-Snacks.png",
-            description: "Delivery!",
-          },
-        ],
-      },
-      isOpen: true,
-      aggregatedDiscountInfoV2: {},
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {
-            badgeObject: [
-              {
-                attributes: {
-                  description: "Delivery!",
-                  imageId: "Rxawards/_CATEGORY-Snacks.png",
-                },
-              },
-            ],
-          },
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "4.1",
-          ratingCount: "6.3K+",
-        },
-        source: "GOOGLE",
-        sourceIconImageId: "v1704440323/google_ratings/rating_google_tag",
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/gupta-brothers-salt-lake-swimming-pool-rest4576",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "857455",
-      name: "Suchali's Artisan Bakehouse",
-      cloudinaryImageId: "a411fbe3dfcbc3c6e9c0b57bb87bc1fa",
-      locality: "Sector 3",
-      areaName: "Salt Lake",
-      costForTwo: "₹600 for two",
-      cuisines: ["Bakery", "Desserts", "Beverages"],
-      avgRating: 4.7,
-      parentId: "196351",
-      avgRatingString: "4.7",
-      totalRatingsString: "658",
-      sla: {
-        deliveryTime: 43,
-        lastMileTravel: 6.5,
-        serviceability: "SERVICEABLE",
-        slaString: "40-45 mins",
-        lastMileTravelString: "6.5 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 23:59:00",
-        opened: true,
-      },
-      badges: {
-        imageBadges: [
-          {
-            imageId: "newg.png",
-            description: "Gourmet",
-          },
-        ],
-      },
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {
-            badgeObject: [
-              {
-                attributes: {
-                  description: "Gourmet",
-                  imageId: "newg.png",
-                },
-              },
-            ],
-          },
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "15% OFF",
-        discountTag: "FLAT DEAL",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "--",
-        },
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/suchalis-artisan-bakehouse-sector-3-salt-lake-rest857455",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "79670",
-      name: "Tea Junction",
-      cloudinaryImageId: "77d2fffe27cd59af5045a102d08af522",
-      locality: "Lake Town",
-      areaName: "Lake Town",
-      costForTwo: "₹150 for two",
-      cuisines: ["Beverages", "Snacks", "Desserts"],
-      avgRating: 4.5,
-      parentId: "4311",
-      avgRatingString: "4.5",
-      totalRatingsString: "7.3K+",
-      sla: {
-        deliveryTime: 39,
-        lastMileTravel: 3,
-        serviceability: "SERVICEABLE",
-        slaString: "35-40 mins",
-        lastMileTravelString: "3.0 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 23:45:00",
-        opened: true,
-      },
-      badges: {
-        imageBadges: [
-          {
-            imageId: "Rxawards/_CATEGORY-Cafe%20&%20Chai.png",
-            description: "Delivery!",
-          },
-        ],
-      },
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {
-            badgeObject: [
-              {
-                attributes: {
-                  description: "Delivery!",
-                  imageId: "Rxawards/_CATEGORY-Cafe%20&%20Chai.png",
-                },
-              },
-            ],
-          },
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "30% OFF",
-        subHeader: "UPTO ₹75",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "--",
-        },
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/tea-junction-lake-town-rest79670",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "777148",
-      name: "FNP Cakes By Ferns N Petals",
-      cloudinaryImageId:
-        "RX_THUMBNAIL/IMAGES/VENDOR/2025/8/12/14b4d543-a4ec-438e-afe4-16f03367c998_777148.jpg",
-      locality: "MUNICIPAL CORPORATION",
-      areaName: "Circus Avenue",
-      costForTwo: "₹499 for two",
-      cuisines: [
-        "Desserts",
-        "Bakery",
-        "Sweets",
-        "Ice Cream",
-        "Beverages",
-        "North Indian",
-        "Chinese",
-      ],
-      avgRating: 4.7,
-      veg: true,
-      parentId: "339638",
-      avgRatingString: "4.7",
-      totalRatingsString: "978",
-      sla: {
-        deliveryTime: 52,
-        lastMileTravel: 9.5,
-        serviceability: "SERVICEABLE",
-        slaString: "50-60 mins",
-        lastMileTravelString: "9.5 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 23:00:00",
-        opened: true,
-      },
-      badges: {
-        imageBadges: [
-          {
-            imageId: "v1695133679/badges/Pure_Veg111.png",
-            description: "pureveg",
-          },
-        ],
-      },
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {
-            badgeObject: [
-              {
-                attributes: {
-                  description: "pureveg",
-                  imageId: "v1695133679/badges/Pure_Veg111.png",
-                },
-              },
-            ],
-          },
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "₹151 OFF",
-        subHeader: "ABOVE ₹899",
-        discountTag: "FLAT DEAL",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "--",
-        },
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/fnp-cakes-by-ferns-n-petals-municipal-corporation-circus-avenue-rest777148",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "4597",
-      name: "Banana Leaf",
-      cloudinaryImageId: "ncv8nqgsgzzejoxp9nyh",
-      locality: "Salt Lake",
-      areaName: "Salt Lake",
-      costForTwo: "₹200 for two",
-      cuisines: ["South Indian", "Beverages", "Desserts"],
-      avgRating: 4.4,
-      veg: true,
-      parentId: "1285",
-      avgRatingString: "4.4",
-      totalRatingsString: "18K+",
-      sla: {
-        deliveryTime: 59,
-        lastMileTravel: 7.7,
-        serviceability: "SERVICEABLE",
-        slaString: "55-65 mins",
-        lastMileTravelString: "7.7 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 22:00:00",
-        opened: true,
-      },
-      badges: {},
-      isOpen: true,
-      aggregatedDiscountInfoV2: {},
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {},
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "--",
-        },
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/banana-leaf-salt-lake-rest4597",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "67717",
-      name: "Kookie Jar",
-      cloudinaryImageId: "0b69d733f3174c1d7ef9829e2a2fc33b",
-      locality: "Loudon Street",
-      areaName: "Loudon Street",
-      costForTwo: "₹350 for two",
-      cuisines: ["Desserts", "Snacks", "Bakery", "Ice Cream"],
-      avgRating: 4.8,
-      parentId: "5550",
-      avgRatingString: "4.8",
-      totalRatingsString: "16K+",
-      sla: {
-        deliveryTime: 55,
-        lastMileTravel: 8.7,
-        serviceability: "SERVICEABLE",
-        slaString: "50-60 mins",
-        lastMileTravelString: "8.7 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 21:30:00",
-        opened: true,
-      },
-      badges: {},
-      isOpen: true,
-      aggregatedDiscountInfoV2: {},
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {},
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "--",
-        },
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/kookie-jar-loudon-street-rest67717",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "258968",
-      name: "Machhli Baba Fries",
-      cloudinaryImageId: "pqqqckhvkmfazk9iahv0",
-      locality: "Bentick Street",
-      areaName: "Central Kolkata",
-      costForTwo: "₹300 for two",
-      cuisines: [
-        "Bengali",
-        "Street Food",
-        "Rolls & Wraps",
-        "Kebabs",
-        "Fast Food",
-      ],
-      avgRating: 4.5,
-      parentId: "4413",
-      avgRatingString: "4.5",
-      totalRatingsString: "3.2K+",
-      sla: {
-        deliveryTime: 59,
-        lastMileTravel: 6.4,
-        serviceability: "SERVICEABLE",
-        slaString: "55-65 mins",
-        lastMileTravelString: "6.4 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 23:59:00",
-        opened: true,
-      },
-      badges: {},
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {},
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "10% OFF",
-        subHeader: "UPTO ₹40",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "--",
-        },
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/machhli-baba-fries-bentick-street-central-kolkata-rest258968",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "834074",
-      name: "The Dessert Heaven - Pastry, Brownie and Cakes",
-      cloudinaryImageId:
-        "RX_THUMBNAIL/IMAGES/VENDOR/2025/9/29/82f5cfe0-d837-47b1-8b9b-c49a1ca4f83c_834074.JPG",
-      locality: "KALINDI HOUSING ESTATE",
-      areaName: "Kestopur",
-      costForTwo: "₹200 for two",
-      cuisines: [
-        "Bakery",
-        "Desserts",
-        "Beverages",
-        "Ice Cream",
-        "Sweets",
-        "Juices",
-        "Bengali",
-      ],
-      avgRating: 4.4,
-      veg: true,
-      parentId: "506176",
-      avgRatingString: "4.4",
-      totalRatingsString: "343",
-      sla: {
-        deliveryTime: 44,
-        lastMileTravel: 3.5,
-        serviceability: "SERVICEABLE",
-        slaString: "40-45 mins",
-        lastMileTravelString: "3.5 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-15 02:00:00",
-        opened: true,
-      },
-      badges: {
-        imageBadges: [
-          {
-            imageId: "v1695133679/badges/Pure_Veg111.png",
-            description: "pureveg",
-          },
-        ],
-      },
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {
-            badgeObject: [
-              {
-                attributes: {
-                  description: "pureveg",
-                  imageId: "v1695133679/badges/Pure_Veg111.png",
-                },
-              },
-            ],
-          },
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "ITEMS",
-        subHeader: "AT ₹69",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "--",
-        },
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/the-dessert-heaven-pastry-brownie-and-cakes-kalindi-housing-estate-kestopur-rest834074",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "80507",
-      name: "The Yellow Straw",
-      cloudinaryImageId: "8f52ceb30e31faed0c2d6ee81b8c639d",
-      locality: "City Centre 1",
-      areaName: "Bidhannagar",
-      costForTwo: "₹200 for two",
-      cuisines: ["Juices", "Healthy Food", "Salads", "Milkshakes"],
-      avgRating: 4.7,
-      veg: true,
-      parentId: "10442",
-      avgRatingString: "4.7",
-      totalRatingsString: "8.8K+",
-      sla: {
-        deliveryTime: 46,
-        lastMileTravel: 5.7,
-        serviceability: "SERVICEABLE",
-        slaString: "45-50 mins",
-        lastMileTravelString: "5.7 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 22:00:00",
-        opened: true,
-      },
-      badges: {},
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {},
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "ITEMS",
-        subHeader: "AT ₹219",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "--",
-        },
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/the-yellow-straw-city-centre-1-bidhannagar-rest80507",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "58093",
-      name: "Cakes",
-      cloudinaryImageId:
-        "RX_THUMBNAIL/IMAGES/VENDOR/2025/6/16/c4ce3a24-a44c-46e1-ac2b-3c2af166c7da_58093.jpg",
-      locality: "Shakespeare Sarani",
-      areaName: "Esplanade",
-      costForTwo: "₹200 for two",
-      cuisines: ["Bakery", "Desserts", "Snacks"],
-      avgRating: 4.8,
-      parentId: "4861",
-      avgRatingString: "4.8",
-      totalRatingsString: "18K+",
-      sla: {
-        deliveryTime: 51,
-        lastMileTravel: 8.7,
-        serviceability: "SERVICEABLE",
-        slaString: "50-60 mins",
-        lastMileTravelString: "8.7 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 22:00:00",
-        opened: true,
-      },
-      badges: {
-        imageBadges: [
-          {
-            imageId: "Rxawards/_CATEGORY-Desserts.png",
-            description: "Delivery!",
-          },
-        ],
-      },
-      isOpen: true,
-      aggregatedDiscountInfoV2: {},
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {
-            badgeObject: [
-              {
-                attributes: {
-                  description: "Delivery!",
-                  imageId: "Rxawards/_CATEGORY-Desserts.png",
-                },
-              },
-            ],
-          },
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "3.9",
-          ratingCount: "280",
-        },
-        source: "GOOGLE",
-        sourceIconImageId: "v1704440323/google_ratings/rating_google_tag",
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/cakes-shakespeare-sarani-esplanade-rest58093",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "25142",
-      name: "Hotel Pan Asia Continental",
-      cloudinaryImageId:
-        "RX_THUMBNAIL/IMAGES/VENDOR/2025/9/8/73113cd7-7a7d-47bc-8f70-ad9f2e914c56_25142.jpg",
-      locality: "Paddapukur",
-      areaName: "Central Kolkata",
-      costForTwo: "₹800 for two",
-      cuisines: [
-        "Continental",
-        "Italian",
-        "Pastas",
-        "Salads",
-        "Desserts",
-        "Beverages",
-      ],
-      avgRating: 4.5,
-      parentId: "453924",
-      avgRatingString: "4.5",
-      totalRatingsString: "2.4K+",
-      sla: {
-        deliveryTime: 73,
-        lastMileTravel: 11.5,
-        serviceability: "SERVICEABLE",
-        slaString: "70-80 mins",
-        lastMileTravelString: "11.5 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-14 23:55:00",
-        opened: true,
-      },
-      badges: {
-        imageBadges: [
-          {
-            imageId: "newg.png",
-            description: "Gourmet",
-          },
-        ],
-      },
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {
-            badgeObject: [
-              {
-                attributes: {
-                  description: "Gourmet",
-                  imageId: "newg.png",
-                },
-              },
-            ],
-          },
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "ITEMS",
-        subHeader: "AT ₹149",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "4.3",
-          ratingCount: "10K+",
-        },
-        source: "GOOGLE",
-        sourceIconImageId: "v1704440323/google_ratings/rating_google_tag",
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/hotel-pan-asia-continental-paddapukur-central-kolkata-rest25142",
-      type: "WEBLINK",
-    },
-  },
-  {
-    info: {
-      id: "595195",
-      name: "Pizza Hut",
-      cloudinaryImageId:
-        "RX_THUMBNAIL/IMAGES/VENDOR/2025/9/1/d0ebf470-aa7c-4c58-9ecc-88c791f118c8_595195.JPG",
-      locality: "Liluah",
-      areaName: "Bally",
-      costForTwo: "₹350 for two",
-      cuisines: ["Pizzas"],
-      avgRating: 4.3,
-      parentId: "721",
-      avgRatingString: "4.3",
-      totalRatingsString: "2.7K+",
-      sla: {
-        deliveryTime: 81,
-        lastMileTravel: 10.8,
-        serviceability: "SERVICEABLE",
-        slaString: "80-90 mins",
-        lastMileTravelString: "10.8 km",
-        iconType: "ICON_TYPE_EMPTY",
-      },
-      availability: {
-        nextCloseTime: "2025-10-15 00:00:00",
-        opened: true,
-      },
-      badges: {
-        imageBadges: [
-          {
-            imageId: "Rxawards/_CATEGORY-Pizza.png",
-            description: "Delivery!",
-          },
-        ],
-      },
-      isOpen: true,
-      type: "F",
-      badgesV2: {
-        entityBadges: {
-          imageBased: {
-            badgeObject: [
-              {
-                attributes: {
-                  description: "Delivery!",
-                  imageId: "Rxawards/_CATEGORY-Pizza.png",
-                },
-              },
-            ],
-          },
-          textBased: {},
-          textExtendedBadges: {},
-        },
-      },
-      aggregatedDiscountInfoV3: {
-        header: "₹200 OFF",
-        subHeader: "ABOVE ₹999",
-        discountTag: "FLAT DEAL",
-      },
-      differentiatedUi: {
-        displayType: "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
-        differentiatedUiMediaDetails: {
-          lottie: {},
-          video: {},
-        },
-      },
-      reviewsSummary: {},
-      displayType: "RESTAURANT_DISPLAY_TYPE_DEFAULT",
-      restaurantOfferPresentationInfo: {},
-      externalRatings: {
-        aggregatedRating: {
-          rating: "--",
-        },
-      },
-      ratingsDisplayPreference: "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
-    },
-    analytics: {
-      context: "seo-data-3b86a8b5-4178-43de-9646-07ac6b25b6b5",
-    },
-    cta: {
-      link: "https://www.swiggy.com/city/kolkata/pizza-hut-liluah-bally-rest595195",
-      type: "WEBLINK",
-    },
-  },
-];
+};

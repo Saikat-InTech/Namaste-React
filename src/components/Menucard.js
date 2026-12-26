@@ -1,26 +1,45 @@
-import { MENU_URl } from "../util/constant";
-import { useEffect } from "react";
+import { useState } from "react";
+import { mock_data } from "../util/mock_data";
 
 const Menucard = () => {
-  useEffect(() => {
-    data();
-  }, []);
+  const [show, setShow] = useState(null);
 
-  const data = async () => {
-    const menuItem = await fetch("https://cors.io/?url=" + MENU_URl);
-    // console.log(menuItem);
-    const json = await menuItem.json();
-    // console.log(json);
+  const handleClick = (id) => {
+    setShow((current) => (current === id ? null : id));
   };
 
   return (
-    <div>
-      <h1>name</h1>
-      <h3>avg rat</h3>
-      <ul>
-        <li>briyani</li>
-      </ul>
+    <div className="pt-10">
+      {/* Heading */}
+      <h1 className="text-3xl font-bold text-center mb-8">Our Menu</h1>
+
+      {/* Accordion Container */}
+      <div className="w-8/12 mx-auto">
+        {mock_data.card.card.itemCards.map((e) => {
+          const item = e.card.info;
+
+          return (
+            <div key={item.id} className="mb-4">
+              {/* Accordion Header */}
+              <div
+                className="flex justify-between items-center bg-gray-200 p-4 rounded-lg cursor-pointer"
+                onClick={() => handleClick(item.id)}>
+                <span className="font-bold">{item.name}</span>
+                <span>⬇️</span>
+              </div>
+
+              {/* Accordion Content */}
+              {show === item.id && (
+                <div className="bg-gray-100 p-4 rounded-b-lg">
+                  <p>Price: ₹{item.price / 100}</p>
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 };
+
 export default Menucard;
