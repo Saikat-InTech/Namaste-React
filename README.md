@@ -7,7 +7,7 @@ A React-based food ordering and restaurant browsing project built as a learning 
 ## Live project
 
 - **Repository:** https://github.com/Saikat-InTech/Namaste-React
-- **GitHub Pages (verify deployment):** https://saikat-intech.github.io/Namaste-React/
+- **deployment:**https://namaste-react-nine-sand.vercel.app/
 
 The GitHub Pages address follows the standard GitHub Pages format for this repository. It may not be active unless GitHub Pages is configured for the repository. Replace it with the actual Netlify, Vercel, or other hosting URL if the project is deployed elsewhere.
 
