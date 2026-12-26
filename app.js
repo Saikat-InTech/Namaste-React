@@ -5,8 +5,9 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 // import About from "./src/components/About";
 import Error from "./src/components/Error";
 import Contact from "./src/components/Contact";
-import Mencard from "./src/components/Menucard";
+// import Mencard from "./src/components/Menucard";
 import Menucard from "./src/components/Menucard";
+import ResturantCardMenu from "./src/components/ResturantCardMenu";
 
 const About = lazy(() => import("./src/components/About"));
 const appRouter = createBrowserRouter([
@@ -26,6 +27,10 @@ const appRouter = createBrowserRouter([
   {
     path: "/menucard",
     element: <Menucard />,
+  },
+  {
+    path: "/restaurant/:slug",
+    element: <ResturantCardMenu />,
   },
 ]);
 

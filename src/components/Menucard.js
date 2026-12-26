@@ -7,7 +7,7 @@ const Menucard = () => {
   }, []);
 
   const data = async () => {
-    const menuItem = await fetch(MENU_URl);
+    const menuItem = await fetch("https://cors.io/?url=" + MENU_URl);
     // console.log(menuItem);
     const json = await menuItem.json();
     // console.log(json);

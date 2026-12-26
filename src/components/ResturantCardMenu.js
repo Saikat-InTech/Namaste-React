@@ -1,31 +1,38 @@
 import { useEffect, useState } from "react";
+import ResCard from "./ResCard";
 
 const ResturantCardMenu = () => {
-  const [basicInfo, setBasicInfo] = useState(null);
+  const [menu, setMenu] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
 
+  // Static URL
   const URL =
-    "https://www.zomato.com/webroutes/getPage?page_url=/kolkata/aminia-shyam-bazar/order&location=&isMobile=0";
+    "https://www.swiggy.com/dapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=22.6179161&lng=88.4390412&restaurantId=38941&catalog_qa=undefined&submitAction=ENTER";
 
-  useEffect(() => {
-    data();
-  }, []);
-
-  const data = async () => {
-    const res = await fetch(URL);
-    const json = await res.json();
-    console.log(json);
-
-    const info = json?.page_data?.sections?.SECTION_BASIC_INFO;
-    setBasicInfo(info);
+  const fetchData = async () => {
+    try {
+      const response = await fetch(URL);
+      if (!response.ok) throw new Error("HTTP error " + response.status);
+      const data = await response.json();
+      setMenu(data);
+    } catch (err) {
+      console.error("Fetch error:", err);
+      setError(err.message);
+    } finally {
+      setLoading(false);
+    }
   };
 
+  useEffect(() => {
+    fetchData();
+  }, []);
+
+  if (loading) return <p>Loading menu...</p>;
+  if (error) return <p>Error: {error}</p>;
+
   return (
-    <div>
-      <h1 className="text-center font-bold py-6">
-        Resturant Name: {basicInfo?.name}
-      </h1>
-      <p className="text-center">{basicInfo?.cuisine_string}</p>
-    </div>
+    <div>{menu ? <ResCard menu={menu} /> : <p>No menu available.</p>}</div>
   );
 };
 
