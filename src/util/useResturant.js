@@ -10,7 +10,9 @@ const useResturant = () => {
   const data = async () => {
     const data = await fetch(
       "https://cors.io/?url=" +
-        "https://www.swiggy.com/dapi/restaurants/list/v5?lat=22.6179161&lng=88.4390412&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING",
+        encodeURIComponent(
+          "https://www.swiggy.com/dapi/restaurants/list/v5?lat=22.6179161&lng=88.4390412&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING",
+        ),
     );
 
     const json = await data.json();
