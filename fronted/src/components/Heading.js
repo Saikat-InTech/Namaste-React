@@ -10,7 +10,9 @@ const Heading = () => {
         <Link to="/">Namaste Eats</Link>
 
         <nav className="flex flex-wrap gap-4" aria-label="Main navigation">
-          <NavLink to="/" end>Home</NavLink>
+          <NavLink to="/" end>
+            Home
+          </NavLink>
           <NavLink to="/menu/596698">Menu</NavLink>
           <NavLink to="/about">About</NavLink>
           <NavLink to="/contact">Contact</NavLink>
