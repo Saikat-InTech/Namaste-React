@@ -12,9 +12,24 @@ const { default: connectDatabase } = await import("./config/database.js");
 
 const app = express();
 const port = Number(process.env.PORT) || 5000;
+const allowedOrigins = new Set([
+  "http://localhost:1234",
+  "https://namaste-react-nine-sand.vercel.app",
+  ...(process.env.FRONTEND_ORIGIN || "")
+    .split(",")
+    .map((origin) => origin.trim().replace(/\/$/, ""))
+    .filter(Boolean),
+]);
 
 app.use(
-  cors({ origin: process.env.FRONTEND_ORIGIN || "http://localhost:1234" }),
+  cors({
+    origin: (origin, callback) => {
+      if (!origin || allowedOrigins.has(origin.replace(/\/$/, ""))) {
+        return callback(null, true);
+      }
+      return callback(new Error("Origin is not allowed by CORS."));
+    },
+  }),
 );
 app.use("/api/payments/webhook", express.raw({ type: "application/json" }));
 app.use(express.json());
