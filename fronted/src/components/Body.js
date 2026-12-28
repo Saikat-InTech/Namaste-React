@@ -1,11 +1,8 @@
 import { useMemo, useState } from "react";
-import { CARD_LOGO_URL } from "../util/constant";
 import useResturant from "../util/useResturant";
 import useStatus from "../util/useStatus";
 import Card from "./Card";
 import Shimmer from "./Shimmer";
-
-const heroImage = `${CARD_LOGO_URL}d1e0a3c90c17a817a90049b315eebe1a`;
 
 const Body = () => {
   const [search, setSearch] = useState("");
@@ -18,7 +15,7 @@ const Body = () => {
 
   return (
     <main>
-      <section className="mx-auto grid max-w-7xl gap-8 px-5 pb-12 pt-9 lg:grid-cols-[1.02fr_0.98fr] lg:items-center lg:px-8 lg:pb-16 lg:pt-14">
+      <section className="mx-auto max-w-5xl px-5 pb-12 pt-9 lg:px-8 lg:pb-16 lg:pt-14">
         <div className="py-3">
           <span className="inline-flex items-center gap-2 rounded-full border border-[#d7e4d8] bg-[#eef5ec] px-3.5 py-2 text-xs font-bold uppercase tracking-[0.14em] text-[#286b49]">
             Fresh flavours, close by
@@ -51,14 +48,6 @@ const Body = () => {
           </div>
         </div>
 
-        <div className="relative min-h-[280px] overflow-hidden rounded-[2rem] bg-[#e9e4d7] shadow-[0_20px_55px_rgba(36,55,39,0.12)] sm:min-h-[400px]">
-          <img src={heroImage} alt="Freshly prepared Indian meal" className="absolute inset-0 h-full w-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#15281e]/65 via-transparent to-transparent" />
-          <div className="absolute bottom-5 left-5 right-5 rounded-2xl border border-white/30 bg-white/90 p-4 backdrop-blur sm:bottom-7 sm:left-7 sm:right-auto sm:min-w-64">
-            <p className="text-xs font-bold uppercase tracking-widest text-[#41815b]">Neighbourhood pick</p>
-            <p className="mt-1 text-lg font-bold text-[#173d2d]">A little spice, a lot of comfort</p>
-          </div>
-        </div>
       </section>
 
       <section id="restaurants" className="border-t border-[#ebe8df] bg-white/60">
