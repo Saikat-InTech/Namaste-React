@@ -1,9 +1,26 @@
-import { createContext, useContext, useMemo, useState } from "react";
+import { createContext, useContext, useEffect, useMemo, useState } from "react";
 
 const CartContext = createContext(null);
+const CART_STORAGE_KEY = "namaste-eats-cart";
 
 export const CartProvider = ({ children }) => {
-  const [items, setItems] = useState([]);
+  const [items, setItems] = useState(() => {
+    try {
+      const savedItems = window.localStorage.getItem(CART_STORAGE_KEY);
+      const parsedItems = savedItems ? JSON.parse(savedItems) : [];
+      return Array.isArray(parsedItems) ? parsedItems : [];
+    } catch {
+      return [];
+    }
+  });
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(items));
+    } catch {
+      // The cart still works for this session if browser storage is unavailable.
+    }
+  }, [items]);
 
   const addItem = (item) => {
     setItems((current) => {
