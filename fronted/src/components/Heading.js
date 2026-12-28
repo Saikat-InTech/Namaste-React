@@ -1,32 +1,40 @@
-import useStatus from "../util/useStatus";
+import { Link, NavLink } from "react-router-dom";
+import { useCart } from "../context/CartContext";
 
-import { LOGO_URL } from "../util/constant";
-import { Link } from "react-router-dom";
+const linkClass = ({ isActive }) =>
+  `text-sm font-medium transition ${isActive ? "text-[#14704b]" : "text-slate-600 hover:text-[#14704b]"}`;
+
 const Heading = () => {
-  const status = useStatus();
+  const { itemCount } = useCart();
+
   return (
-    <div className="flex justify-between items-center bg-gray-200">
-      <div className="w-24 p-4">
-        <img alt="Food Delivery Logo" src={LOGO_URL} />
+    <header className="sticky top-0 z-30 border-b border-[#e7e5de] bg-[#fbf9f4]/95 backdrop-blur">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-5 py-4 lg:px-8">
+        <Link to="/" className="flex shrink-0 items-center gap-2.5" aria-label="Namaste Eats home">
+          <span className="grid h-10 w-10 place-items-center rounded-2xl bg-[#126b49] text-xl text-white">N</span>
+          <span className="text-lg font-extrabold tracking-tight text-[#173d2d]">Namaste Eats</span>
+        </Link>
+
+        <nav className="hidden items-center gap-8 md:flex" aria-label="Main navigation">
+          <NavLink to="/" end className={linkClass}>Home</NavLink>
+          <NavLink to="/menu/596698" className={linkClass}>Menu</NavLink>
+          <NavLink to="/about" className={linkClass}>About</NavLink>
+          <NavLink to="/contact" className={linkClass}>Contact</NavLink>
+        </nav>
+
+        <Link
+          to="/cart"
+          className="relative inline-flex items-center gap-2 rounded-full border border-[#d9ded7] bg-white px-4 py-2.5 text-sm font-semibold text-[#173d2d] shadow-sm transition hover:border-[#14704b]"
+          aria-label={`Cart, ${itemCount} items`}>
+          <span aria-hidden="true">Bag</span>
+          <span>Cart</span>
+          <span className="grid min-w-6 place-items-center rounded-full bg-[#f2a23a] px-1.5 py-0.5 text-xs font-bold text-[#253528]">
+            {itemCount}
+          </span>
+        </Link>
       </div>
-      <div className="">
-        <ul className="flex p-6">
-          <li className="p-4">User is: {status ? "online 🟢" : "ofline 🔴"}</li>
-          <Link to="/">
-            <li className="p-4">HOME</li>
-          </Link>
-          <Link to="/about">
-            <li className="p-4">About Us</li>
-          </Link>
-          <Link to="/contact">
-            <li className="p-4">Contact Us</li>
-          </Link>
-          <Link to="cart">
-            <li className="p-4">Cart</li>
-          </Link>
-        </ul>
-      </div>
-    </div>
+    </header>
   );
 };
+
 export default Heading;

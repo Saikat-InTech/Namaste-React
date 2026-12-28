@@ -13,7 +13,7 @@ const loadRazorpay = () =>
     document.body.appendChild(script);
   });
 
-const PayNowButton = ({ amount, itemName }) => {
+const PayNowButton = ({ amount, itemName, onSuccess }) => {
   const [busy, setBusy] = useState(false);
   const [feedback, setFeedback] = useState(null);
 
@@ -51,6 +51,7 @@ const PayNowButton = ({ amount, itemName }) => {
               type: "success",
               text: `Thank you! Your payment was successful. Payment ID: ${verification.paymentId}`,
             });
+            onSuccess?.();
           } catch (error) {
             setFeedback({ type: "error", text: error.message });
           }
@@ -62,7 +63,7 @@ const PayNowButton = ({ amount, itemName }) => {
             setFeedback({ type: "error", text: "Checkout was closed before payment completed." });
           },
         },
-        theme: { color: "#2563eb" },
+        theme: { color: "#14704b" },
       });
 
       checkout.on("payment.failed", (event) => {
@@ -80,13 +81,13 @@ const PayNowButton = ({ amount, itemName }) => {
   };
 
   return (
-    <div>
+    <div className="mt-6">
       <button
         type="button"
-        className="mt-3 rounded bg-blue-600 px-4 py-2 text-white disabled:opacity-60"
+        className="w-full rounded-xl bg-[#e98632] px-5 py-3.5 text-sm font-extrabold text-white shadow-sm transition hover:bg-[#d87524] disabled:cursor-wait disabled:opacity-60"
         onClick={payNow}
-        disabled={busy}>
-        {busy ? "Opening checkout..." : `Pay Now - Rs ${(amount / 100).toFixed(2)}`}
+        disabled={busy || amount < 1}>
+        {busy ? "Opening secure checkout…" : `Pay now · ₹${(amount / 100).toFixed(2)}`}
       </button>
       {feedback && (
         <p
