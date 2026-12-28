@@ -1,5 +1,9 @@
 import { Router } from "express";
-import { createOrder, handleWebhook, verifyPayment } from "../controllers/paymentController.js";
+import {
+  createOrder,
+  handleWebhook,
+  verifyPayment,
+} from "../controllers/paymentController.js";
 
 const paymentRoutes = Router();
 

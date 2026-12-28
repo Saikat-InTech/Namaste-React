@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const API_URL = "http://localhost:5000/api/payments";
+const API_URL = "https://namaste-react-wxz4.onrender.com/api/payments";
 const CHECKOUT_SCRIPT = "https://checkout.razorpay.com/v1/checkout.js";
 
 const loadRazorpay = () =>

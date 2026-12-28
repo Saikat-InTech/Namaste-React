@@ -6,7 +6,9 @@ export const createOrder = async (req, res) => {
   const amount = Number(req.body.amount);
 
   if (!Number.isSafeInteger(amount) || amount < 1) {
-    return res.status(400).json({ message: "Amount must be a positive integer in paise." });
+    return res
+      .status(400)
+      .json({ message: "Amount must be a positive integer in paise." });
   }
 
   try {
@@ -31,20 +33,29 @@ export const createOrder = async (req, res) => {
     });
   } catch (error) {
     console.error("Razorpay order creation failed:", error.message);
-    return res.status(502).json({ message: "Could not create a payment order." });
+    return res
+      .status(502)
+      .json({ message: "Could not create a payment order." });
   }
 };
 
 export const verifyPayment = async (req, res) => {
-  const { razorpay_order_id: orderId, razorpay_payment_id: paymentId, razorpay_signature: signature } = req.body;
+  const {
+    razorpay_order_id: orderId,
+    razorpay_payment_id: paymentId,
+    razorpay_signature: signature,
+  } = req.body;
 
   if (!orderId || !paymentId || !signature) {
-    return res.status(400).json({ message: "Payment verification details are required." });
+    return res
+      .status(400)
+      .json({ message: "Payment verification details are required." });
   }
 
   try {
     const payment = await Payment.findOne({ orderId });
-    if (!payment) return res.status(404).json({ message: "Payment order not found." });
+    if (!payment)
+      return res.status(404).json({ message: "Payment order not found." });
 
     const expectedSignature = crypto
       .createHmac("sha256", process.env.Secret_Key)
@@ -53,7 +64,9 @@ export const verifyPayment = async (req, res) => {
 
     const expected = Buffer.from(expectedSignature, "hex");
     const received = Buffer.from(signature, "hex");
-    const valid = expected.length === received.length && crypto.timingSafeEqual(expected, received);
+    const valid =
+      expected.length === received.length &&
+      crypto.timingSafeEqual(expected, received);
 
     if (!valid) {
       return res.status(400).json({ message: "Payment signature is invalid." });
@@ -62,7 +75,11 @@ export const verifyPayment = async (req, res) => {
     payment.paymentId = paymentId;
     payment.status = "paid";
     await payment.save();
-    return res.json({ message: "Payment verified.", paymentId, status: payment.status });
+    return res.json({
+      message: "Payment verified.",
+      paymentId,
+      status: payment.status,
+    });
   } catch (error) {
     console.error("Payment verification failed:", error.message);
     return res.status(500).json({ message: "Could not verify this payment." });
@@ -74,10 +91,14 @@ export const handleWebhook = async (req, res) => {
   const signature = req.get("x-razorpay-signature");
 
   if (!webhookSecret) {
-    return res.status(500).json({ message: "Webhook secret is not configured." });
+    return res
+      .status(500)
+      .json({ message: "Webhook secret is not configured." });
   }
   if (!Buffer.isBuffer(req.body) || !signature) {
-    return res.status(400).json({ message: "Raw webhook body and signature are required." });
+    return res
+      .status(400)
+      .json({ message: "Raw webhook body and signature are required." });
   }
 
   const expectedSignature = crypto
@@ -86,7 +107,10 @@ export const handleWebhook = async (req, res) => {
     .digest("hex");
   const expected = Buffer.from(expectedSignature, "hex");
   const received = Buffer.from(signature, "hex");
-  if (expected.length !== received.length || !crypto.timingSafeEqual(expected, received)) {
+  if (
+    expected.length !== received.length ||
+    !crypto.timingSafeEqual(expected, received)
+  ) {
     return res.status(400).json({ message: "Invalid webhook signature." });
   }
 
@@ -96,13 +120,20 @@ export const handleWebhook = async (req, res) => {
     const orderId = paymentEntity?.order_id;
     const paymentId = paymentEntity?.id;
 
-    if (!orderId || !paymentId) return res.status(400).json({ message: "Webhook payment details are missing." });
-    if (event.event !== "payment.captured" && event.event !== "payment.failed") {
+    if (!orderId || !paymentId)
+      return res
+        .status(400)
+        .json({ message: "Webhook payment details are missing." });
+    if (
+      event.event !== "payment.captured" &&
+      event.event !== "payment.failed"
+    ) {
       return res.status(200).json({ received: true, ignored: true });
     }
 
     const payment = await Payment.findOne({ orderId });
-    if (!payment) return res.status(404).json({ message: "Payment order not found." });
+    if (!payment)
+      return res.status(404).json({ message: "Payment order not found." });
 
     payment.paymentId = paymentId;
     payment.status = event.event === "payment.captured" ? "paid" : "failed";
@@ -110,6 +141,8 @@ export const handleWebhook = async (req, res) => {
     return res.status(200).json({ received: true });
   } catch (error) {
     console.error("Razorpay webhook processing failed:", error.message);
-    return res.status(400).json({ message: "Could not process webhook payload." });
+    return res
+      .status(400)
+      .json({ message: "Could not process webhook payload." });
   }
 };
