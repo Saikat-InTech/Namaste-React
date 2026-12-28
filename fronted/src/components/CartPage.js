@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { CARD_LOGO_URL } from "../util/constant";
 import { useCart } from "../context/CartContext";
@@ -7,6 +8,12 @@ const formatRupees = (paise) => `₹${(paise / 100).toFixed(2)}`;
 
 const CartPage = () => {
   const { items, itemCount, subtotal, setQuantity, removeItem, clearCart } = useCart();
+  const [paymentId, setPaymentId] = useState("");
+
+  const handlePaymentSuccess = (verification) => {
+    setPaymentId(verification.paymentId);
+    clearCart();
+  };
 
   return (
     <main className="mx-auto max-w-6xl px-5 py-9 lg:px-8 lg:py-12">
@@ -16,7 +23,14 @@ const CartPage = () => {
         <p className="mt-2 text-sm text-slate-500">{itemCount} {itemCount === 1 ? "item" : "items"} ready for the table</p>
       </div>
 
-      {items.length === 0 ? (
+      {paymentId ? (
+        <section className="max-w-xl border border-slate-200 bg-white p-6">
+          <h2 className="text-xl font-bold">Payment successful</h2>
+          <p className="mt-2">Your payment was received.</p>
+          <p className="mt-2 text-sm">Payment ID: {paymentId}</p>
+          <Link to="/" className="mt-5 inline-block underline">Back to home</Link>
+        </section>
+      ) : items.length === 0 ? (
         <section className="rounded-[1.6rem] border border-dashed border-[#d8ddd5] bg-white px-6 py-16 text-center">
           <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-[#eef5ec] text-2xl" aria-hidden="true">🛍</span>
           <h2 className="mt-5 text-xl font-bold text-[#173d2d]">Your cart is waiting for something delicious</h2>
@@ -67,7 +81,7 @@ const CartPage = () => {
             <div className="mt-3 flex justify-between text-sm text-slate-600"><span>Delivery</span><span className="font-semibold text-[#277047]">Free</span></div>
             <div className="my-5 border-t border-dashed border-[#dfe4dc]" />
             <div className="flex justify-between text-base font-extrabold text-[#173d2d]"><span>Total</span><span>{formatRupees(subtotal)}</span></div>
-            <PayNowButton amount={subtotal} itemName={`Food order (${itemCount} items)`} onSuccess={clearCart} />
+            <PayNowButton amount={subtotal} itemName={`Food order (${itemCount} items)`} onSuccess={handlePaymentSuccess} />
             <p className="mt-3 text-center text-xs leading-5 text-slate-400">Secure payment powered by Razorpay</p>
           </aside>
         </div>

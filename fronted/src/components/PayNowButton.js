@@ -51,7 +51,7 @@ const PayNowButton = ({ amount, itemName, onSuccess }) => {
               type: "success",
               text: `Thank you! Your payment was successful. Payment ID: ${verification.paymentId}`,
             });
-            onSuccess?.();
+            onSuccess?.(verification);
           } catch (error) {
             setFeedback({ type: "error", text: error.message });
           }
